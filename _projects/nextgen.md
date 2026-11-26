@@ -19,7 +19,7 @@ description: >-
   Tools that integrate genomic and other multimodal data into artificial
   intelligence models for cardiovascular medicine, including federated
   learning across distributed clinical infrastructures.
-order: 6
+order: 7
 status: ongoing
 period: 2024–2027
 funder: Horizon Europe (grant 101136962) and the Swiss State Secretariat for Education, Research and Innovation (SERI)

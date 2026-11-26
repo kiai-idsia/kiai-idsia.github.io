@@ -13,7 +13,7 @@ description: >-
   A machine learning score that predicts all-cause mortality up to 48 months
   after transcatheter edge-to-edge repair of the mitral valve, to support
   shared decision-making between clinicians and patients.
-order: 10
+order: 11
 status: completed
 period: 2023–2025
 role: Statistical analysis and machine learning

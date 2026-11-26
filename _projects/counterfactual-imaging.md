@@ -13,7 +13,7 @@ description: >-
   Generative models with a causal structure that predict how the radiological
   presentation of pulmonary oedema in intensive care patients would change
   under a different fluid therapy.
-order: 7
+order: 8
 status: ongoing
 period: Ongoing
 role: Methodological development

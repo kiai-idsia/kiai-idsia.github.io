@@ -13,7 +13,7 @@ description: >-
   Target trial emulation on routinely collected intensive care data, to
   estimate the effect of prone positioning on mortality and how this effect
   varies across patients.
-order: 8
+order: 9
 status: ongoing
 period: Ongoing
 role: Methodological development and analysis
@@ -34,8 +34,6 @@ figures:
       lactate and PEEP; treatment, prone positioning; outcome, in-hospital mortality) and
       estimated mortality reduction compared with the reference randomised
       trial, also for different durations of pronation.
-publications: [angelotti2026causal]
-software: [causal-ai-clinician]
 ---
 
 ## Challenge
@@ -57,8 +55,8 @@ randomised trial, estimate conditional average treatment effects across
 patient characteristics, and compare treatment strategies that differ in the
 duration of pronation.
 
-The related publication below applies causal AI to the early haemodynamic
-management of septic shock.
+A related project, [Causal AI Clinician]({{ '/projects/causal-ai-clinician/' | relative_url }}),
+applies causal models to the haemodynamic management of septic shock.
 
 ## Recognition
 

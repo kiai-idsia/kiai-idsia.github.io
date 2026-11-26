@@ -13,7 +13,7 @@ description: >-
   Interpretable, personalised insights on glucose management during physical
   activity for people with type 1 diabetes, combining machine learning with
   large language models.
-order: 9
+order: 10
 funder_short: Innosuisse Innovation Cheque
 status: completed
 period: 2024–2025
